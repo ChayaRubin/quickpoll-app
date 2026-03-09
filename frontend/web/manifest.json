@@ -1,0 +1,9 @@
+{
+    "name": "QuickPoll",
+    "short_name": "QuickPoll",
+    "start_url": ".",
+    "display": "standalone",
+    "background_color": "#F8FAFC",
+    "theme_color": "#6366F1",
+    "description": "A modern poll and voting application"
+}
